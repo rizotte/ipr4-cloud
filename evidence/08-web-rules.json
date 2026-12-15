@@ -1,0 +1,41 @@
+{
+  "id": "enp0941og7uua3bd0r07",
+  "folder_id": "b1gmd88vqh2vv9b1a9es",
+  "created_at": "2026-12-15T15:00:22Z",
+  "name": "ipr4-private-web",
+  "network_id": "enpi4ef9uuh9i3qakosp",
+  "status": "ACTIVE",
+  "rules": [
+    {
+      "id": "enp6nncpqtd7mks6lbkp",
+      "direction": "INGRESS",
+      "ports": {
+        "from_port": "8080",
+        "to_port": "8080"
+      },
+      "protocol_name": "TCP",
+      "protocol_number": "6",
+      "cidr_blocks": {
+        "v4_cidr_blocks": [
+          "10.44.1.0/27"
+        ]
+      }
+    },
+    {
+      "id": "enp0bvbf54dkd5heeg08",
+      "direction": "INGRESS",
+      "ports": {
+        "from_port": "22",
+        "to_port": "22"
+      },
+      "protocol_name": "TCP",
+      "protocol_number": "6",
+      "cidr_blocks": {
+        "v4_cidr_blocks": [
+          "10.44.2.10/32"
+        ]
+      }
+    }
+  ]
+}
+

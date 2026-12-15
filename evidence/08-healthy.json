@@ -1,0 +1,31 @@
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.44.0.11",
+      "subnet_id": "e9bvv7cs1dngstpqsc5u"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.44.0.12",
+      "subnet_id": "e9bvv7cs1dngstpqsc5u"
+    }
+  }
+]
+

@@ -1,0 +1,53 @@
+yandex_compute_instance.probe: Destroying... [id=fv4hnlh1ts0j9c1seopm]
+yandex_compute_instance.probe: Still destroying... [id=fv4hnlh1ts0j9c1seopm, 00m10s elapsed]
+yandex_compute_instance.probe: Still destroying... [id=fv4hnlh1ts0j9c1seopm, 00m20s elapsed]
+yandex_compute_instance.probe: Still destroying... [id=fv4hnlh1ts0j9c1seopm, 00m30s elapsed]
+yandex_compute_instance.probe: Still destroying... [id=fv4hnlh1ts0j9c1seopm, 00m40s elapsed]
+yandex_compute_instance.probe: Still destroying... [id=fv4hnlh1ts0j9c1seopm, 00m50s elapsed]
+yandex_compute_instance.probe: Destruction complete after 54s
+yandex_vpc_subnet.probe: Destroying... [id=fl8op2evtfdcrv7vai36]
+yandex_vpc_security_group.probe: Destroying... [id=enpt795h6v9arhataoq8]
+yandex_vpc_subnet.probe: Still destroying... [id=fl8op2evtfdcrv7vai36, 00m10s elapsed]
+yandex_vpc_security_group.probe: Still destroying... [id=enpt795h6v9arhataoq8, 00m10s elapsed]
+yandex_vpc_security_group.probe: Destruction complete after 11s
+yandex_alb_load_balancer.edge[0]: Destroying... [id=ds7n6hdahlpbilsuphqo]
+yandex_vpc_subnet.probe: Destruction complete after 17s
+yandex_alb_load_balancer.edge[0]: Still destroying... [id=ds7n6hdahlpbilsuphqo, 00m10s elapsed]
+yandex_alb_load_balancer.edge[0]: Still destroying... [id=ds7n6hdahlpbilsuphqo, 00m20s elapsed]
+yandex_alb_load_balancer.edge[0]: Still destroying... [id=ds7n6hdahlpbilsuphqo, 00m30s elapsed]
+yandex_alb_load_balancer.edge[0]: Still destroying... [id=ds7n6hdahlpbilsuphqo, 00m40s elapsed]
+yandex_alb_load_balancer.edge[0]: Still destroying... [id=ds7n6hdahlpbilsuphqo, 00m50s elapsed]
+yandex_alb_load_balancer.edge[0]: Still destroying... [id=ds7n6hdahlpbilsuphqo, 01m00s elapsed]
+yandex_alb_load_balancer.edge[0]: Still destroying... [id=ds7n6hdahlpbilsuphqo, 01m10s elapsed]
+yandex_alb_load_balancer.edge[0]: Still destroying... [id=ds7n6hdahlpbilsuphqo, 01m20s elapsed]
+yandex_alb_load_balancer.edge[0]: Still destroying... [id=ds7n6hdahlpbilsuphqo, 01m30s elapsed]
+yandex_alb_load_balancer.edge[0]: Still destroying... [id=ds7n6hdahlpbilsuphqo, 01m40s elapsed]
+yandex_alb_load_balancer.edge[0]: Destruction complete after 1m46s
+yandex_alb_virtual_host.http[0]: Destroying... [id=ds7mnet9o5vdfqpu2ioa/ipr4-host]
+yandex_vpc_security_group.edge[0]: Destroying... [id=enpc1ot2s5jga0efqukg]
+yandex_vpc_security_group.edge[0]: Destruction complete after 0s
+yandex_alb_virtual_host.http[0]: Destruction complete after 1s
+yandex_alb_http_router.router[0]: Destroying... [id=ds7mnet9o5vdfqpu2ioa]
+yandex_alb_backend_group.web[0]: Destroying... [id=ds7qs3hts219bf621gjo]
+yandex_alb_http_router.router[0]: Destruction complete after 0s
+yandex_alb_backend_group.web[0]: Destruction complete after 1s
+yandex_alb_target_group.web[0]: Destroying... [id=ds7m60od8ddlf286phmu]
+yandex_alb_target_group.web[0]: Destruction complete after 0s
+yandex_compute_instance.web["web-2"]: Destroying... [id=fhm0b5bk1f5i9ou3927m]
+yandex_compute_instance.web["web-1"]: Destroying... [id=fhmhqompqjhamjlrft41]
+yandex_compute_instance.web["web-2"]: Still destroying... [id=fhm0b5bk1f5i9ou3927m, 00m10s elapsed]
+yandex_compute_instance.web["web-1"]: Still destroying... [id=fhmhqompqjhamjlrft41, 00m10s elapsed]
+yandex_compute_instance.web["web-2"]: Still destroying... [id=fhm0b5bk1f5i9ou3927m, 00m20s elapsed]
+yandex_compute_instance.web["web-1"]: Still destroying... [id=fhmhqompqjhamjlrft41, 00m20s elapsed]
+yandex_compute_instance.web["web-2"]: Destruction complete after 26s
+yandex_compute_instance.web["web-1"]: Destruction complete after 26s
+yandex_vpc_subnet.vm: Destroying... [id=e9bvv7cs1dngstpqsc5u]
+yandex_vpc_security_group.web[0]: Destroying... [id=enp0941og7uua3bd0r07]
+yandex_vpc_security_group.web[0]: Destruction complete after 0s
+yandex_vpc_subnet.alb[0]: Destroying... [id=e9b1bh51pr3sgscut4p3]
+yandex_vpc_subnet.vm: Destruction complete after 1s
+yandex_vpc_subnet.alb[0]: Destruction complete after 5s
+yandex_vpc_network.lab: Destroying... [id=enpi4ef9uuh9i3qakosp]
+yandex_vpc_network.lab: Destruction complete after 0s
+
+Apply complete! Resources: 0 added, 0 changed, 15 destroyed.

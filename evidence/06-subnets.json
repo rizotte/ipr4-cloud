@@ -1,0 +1,29 @@
+[
+  {
+    "name": "ipr4-alb",
+    "zone_id": "ru-central1-a",
+    "id": "e9b1bh51pr3sgscut4p3",
+    "network_id": "enpi4ef9uuh9i3qakosp",
+    "v4_cidr_blocks": [
+      "10.44.1.0/27"
+    ]
+  },
+  {
+    "name": "ipr4-vm",
+    "zone_id": "ru-central1-a",
+    "id": "e9bvv7cs1dngstpqsc5u",
+    "network_id": "enpi4ef9uuh9i3qakosp",
+    "v4_cidr_blocks": [
+      "10.44.0.0/24"
+    ]
+  },
+  {
+    "name": "ipr4-probe",
+    "zone_id": "ru-central1-d",
+    "id": "fl8op2evtfdcrv7vai36",
+    "network_id": "enpi4ef9uuh9i3qakosp",
+    "v4_cidr_blocks": [
+      "10.44.2.0/28"
+    ]
+  }
+]

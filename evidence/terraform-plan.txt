@@ -1,0 +1,24 @@
+data.yandex_compute_image.ubuntu: Reading...
+yandex_vpc_network.lab: Refreshing state... [id=enpi4ef9uuh9i3qakosp]
+yandex_alb_http_router.router[0]: Refreshing state... [id=ds7mnet9o5vdfqpu2ioa]
+data.yandex_compute_image.ubuntu: Still reading... [00m10s elapsed]
+data.yandex_compute_image.ubuntu: Still reading... [00m20s elapsed]
+data.yandex_compute_image.ubuntu: Read complete after 23s [id=fd8e2h8kd8euaq14ugvh]
+yandex_vpc_subnet.probe: Refreshing state... [id=fl8op2evtfdcrv7vai36]
+yandex_vpc_subnet.vm: Refreshing state... [id=e9bvv7cs1dngstpqsc5u]
+yandex_vpc_subnet.alb[0]: Refreshing state... [id=e9b1bh51pr3sgscut4p3]
+yandex_vpc_security_group.edge[0]: Refreshing state... [id=enpc1ot2s5jga0efqukg]
+yandex_vpc_security_group.web[0]: Refreshing state... [id=enp0941og7uua3bd0r07]
+yandex_compute_instance.web["web-1"]: Refreshing state... [id=fhmhqompqjhamjlrft41]
+yandex_compute_instance.web["web-2"]: Refreshing state... [id=fhm0b5bk1f5i9ou3927m]
+yandex_alb_target_group.web[0]: Refreshing state... [id=ds7m60od8ddlf286phmu]
+yandex_alb_backend_group.web[0]: Refreshing state... [id=ds7qs3hts219bf621gjo]
+yandex_alb_virtual_host.http[0]: Refreshing state... [id=ds7mnet9o5vdfqpu2ioa/ipr4-host]
+yandex_alb_load_balancer.edge[0]: Refreshing state... [id=ds7n6hdahlpbilsuphqo]
+yandex_vpc_security_group.probe: Refreshing state... [id=enpt795h6v9arhataoq8]
+yandex_compute_instance.probe: Refreshing state... [id=fv4hnlh1ts0j9c1seopm]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

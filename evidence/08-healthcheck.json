@@ -1,0 +1,33 @@
+{
+  "id": "ds7qs3hts219bf621gjo",
+  "name": "ipr4-http",
+  "folder_id": "b1gmd88vqh2vv9b1a9es",
+  "http": {
+    "backends": [
+      {
+        "name": "ipr4-web",
+        "backend_weight": "1",
+        "load_balancing_config": {},
+        "port": "8080",
+        "target_groups": {
+          "target_group_ids": [
+            "ds7m60od8ddlf286phmu"
+          ]
+        },
+        "healthchecks": [
+          {
+            "timeout": "2s",
+            "interval": "5s",
+            "healthy_threshold": "2",
+            "unhealthy_threshold": "2",
+            "http": {
+              "path": "/health"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "created_at": "2026-12-15T15:01:11.897182748Z"
+}
+

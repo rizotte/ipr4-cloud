@@ -1,0 +1,48 @@
+{
+  "id": "ds7n6hdahlpbilsuphqo",
+  "name": "ipr4-edge",
+  "folder_id": "b1gmd88vqh2vv9b1a9es",
+  "status": "ACTIVE",
+  "listeners": [
+    {
+      "name": "http",
+      "endpoints": [
+        {
+          "addresses": [
+            {
+              "external_ipv4_address": {
+                "address": "62.84.112.216"
+              }
+            }
+          ],
+          "ports": [
+            "80"
+          ]
+        }
+      ],
+      "http": {
+        "handler": {
+          "http_router_id": "ds7mnet9o5vdfqpu2ioa"
+        }
+      }
+    }
+  ],
+  "allocation_policy": {
+    "locations": [
+      {
+        "zone_id": "ru-central1-a",
+        "subnet_id": "e9b1bh51pr3sgscut4p3"
+      }
+    ]
+  },
+  "network_id": "enpi4ef9uuh9i3qakosp",
+  "security_group_ids": [
+    "enpc1ot2s5jga0efqukg"
+  ],
+  "created_at": "2026-12-15T15:01:14.586284323Z",
+  "auto_scale_policy": {
+    "min_zone_size": "2",
+    "max_size": "2"
+  }
+}
+

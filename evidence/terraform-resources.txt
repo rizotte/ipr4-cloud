@@ -1,0 +1,16 @@
+data.yandex_compute_image.ubuntu
+yandex_alb_backend_group.web[0]
+yandex_alb_http_router.router[0]
+yandex_alb_load_balancer.edge[0]
+yandex_alb_target_group.web[0]
+yandex_alb_virtual_host.http[0]
+yandex_compute_instance.probe
+yandex_compute_instance.web["web-1"]
+yandex_compute_instance.web["web-2"]
+yandex_vpc_network.lab
+yandex_vpc_security_group.edge[0]
+yandex_vpc_security_group.probe
+yandex_vpc_security_group.web[0]
+yandex_vpc_subnet.alb[0]
+yandex_vpc_subnet.probe
+yandex_vpc_subnet.vm

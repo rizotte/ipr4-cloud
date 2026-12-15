@@ -1,0 +1,12 @@
+**/.terraform/
+*.tfstate*
+*.tfvars*
+*.tfplan
+*.pem
+.env*
+*.key
+crash*.log
+__pycache__/
+*.pub
+known_hosts*
+.local/

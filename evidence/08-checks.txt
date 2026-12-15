@@ -1,0 +1,106 @@
+2026-12-15T15:17:23Z
+Client: probe, GET http://62.84.112.216/
+- status:
+    zone_statuses:
+      - zone_id: ru-central1-a
+        status: HEALTHY
+  target:
+    ip_address: 10.44.0.11
+    subnet_id: e9bvv7cs1dngstpqsc5u
+- status:
+    zone_statuses:
+      - zone_id: ru-central1-a
+        status: HEALTHY
+  target:
+    ip_address: 10.44.0.12
+    subnet_id: e9bvv7cs1dngstpqsc5u
+
+Hello from ipr4-web-1
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-1
+Hello from ipr4-web-1
+Hello from ipr4-web-2
+Hello from ipr4-web-1
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-1
+Hello from ipr4-web-2
+Direct access from ipr4-probe while both services are up
+Warning: Permanently added '10.44.0.11' (ED25519) to the list of known hosts.
+ipr4-web-1
+active
+ok
+Warning: Permanently added '10.44.0.12' (ED25519) to the list of known hosts.
+ipr4-web-2
+active
+ok
+GET http://10.44.0.11:8080/
+curl: (28) Failed to connect to 10.44.0.11 port 8080 after 4002 ms: Timeout was reached
+curl exit code: 28
+GET http://10.44.0.12:8080/
+curl: (28) Failed to connect to 10.44.0.12 port 8080 after 4002 ms: Timeout was reached
+curl exit code: 28
+2026-12-15T15:17:37Z
+ipr4-web-1: sudo systemctl stop ipr4
+inactive
+2026-12-15T15:18:02Z
+- status:
+    zone_statuses:
+      - zone_id: ru-central1-a
+        status: UNHEALTHY
+        failed_active_hc: true
+  target:
+    ip_address: 10.44.0.11
+    subnet_id: e9bvv7cs1dngstpqsc5u
+- status:
+    zone_statuses:
+      - zone_id: ru-central1-a
+        status: HEALTHY
+  target:
+    ip_address: 10.44.0.12
+    subnet_id: e9bvv7cs1dngstpqsc5u
+
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+ipr4-web-1: sudo systemctl start ipr4
+active
+2026-12-15T15:18:25Z
+- status:
+    zone_statuses:
+      - zone_id: ru-central1-a
+        status: HEALTHY
+  target:
+    ip_address: 10.44.0.11
+    subnet_id: e9bvv7cs1dngstpqsc5u
+- status:
+    zone_statuses:
+      - zone_id: ru-central1-a
+        status: HEALTHY
+  target:
+    ip_address: 10.44.0.12
+    subnet_id: e9bvv7cs1dngstpqsc5u
+
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-1
+Hello from ipr4-web-1
+Hello from ipr4-web-2
+Hello from ipr4-web-1
+Hello from ipr4-web-2
+Hello from ipr4-web-2
+Hello from ipr4-web-1
+Hello from ipr4-web-1
+Hello from ipr4-web-2

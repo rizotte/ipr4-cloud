@@ -1,0 +1,8 @@
+tests\topology.tftest.hcl... in progress
+  run "single_vm"... pass
+  run "private_backends"... pass
+  run "reject_open_ssh"... pass
+tests\topology.tftest.hcl... tearing down
+tests\topology.tftest.hcl... pass
+
+Success! 3 passed, 0 failed.

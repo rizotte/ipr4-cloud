@@ -1,0 +1,17 @@
+{
+  "id": "ds7m60od8ddlf286phmu",
+  "name": "ipr4-targets",
+  "folder_id": "b1gmd88vqh2vv9b1a9es",
+  "targets": [
+    {
+      "ip_address": "10.44.0.11",
+      "subnet_id": "e9bvv7cs1dngstpqsc5u"
+    },
+    {
+      "ip_address": "10.44.0.12",
+      "subnet_id": "e9bvv7cs1dngstpqsc5u"
+    }
+  ],
+  "created_at": "2026-12-15T15:01:11.542796405Z"
+}
+

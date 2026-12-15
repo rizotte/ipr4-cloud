@@ -1,0 +1,11 @@
+{
+  "name": "ipr4-dec-2026",
+  "currency": "RUB",
+  "limit": "50.000000000",
+  "endDate": "2026-12-31",
+  "thresholdPercent": [
+    "40.000000000",
+    "70.000000000"
+  ],
+  "recipients": 1
+}

@@ -1,0 +1,6 @@
+2026-12-15T15:17:23Z
+SSH ubuntu@84.201.169.147
+$ hostname && ip -brief address
+ipr4-probe
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.44.2.10/28 metric 100 fe80::d20d:11ff:febd:621e/64 

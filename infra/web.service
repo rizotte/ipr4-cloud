@@ -1,0 +1,15 @@
+[Unit]
+Description=IPR4 HTTP backend
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 -I /opt/ipr4/web.py
+Restart=on-failure
+DynamicUser=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

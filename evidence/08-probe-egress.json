@@ -1,0 +1,47 @@
+[
+  {
+    "id": "enpntcvunsgo0gfmj7mv",
+    "direction": "EGRESS",
+    "ports": {
+      "from_port": "22",
+      "to_port": "22"
+    },
+    "protocol_name": "TCP",
+    "protocol_number": "6",
+    "cidr_blocks": {
+      "v4_cidr_blocks": [
+        "10.44.0.0/24"
+      ]
+    }
+  },
+  {
+    "id": "enp463dq6p32esm8najj",
+    "direction": "EGRESS",
+    "ports": {
+      "from_port": "8080",
+      "to_port": "8080"
+    },
+    "protocol_name": "TCP",
+    "protocol_number": "6",
+    "cidr_blocks": {
+      "v4_cidr_blocks": [
+        "10.44.0.0/24"
+      ]
+    }
+  },
+  {
+    "id": "enpar8u5mdhdmnt1uhlh",
+    "direction": "EGRESS",
+    "ports": {
+      "from_port": "80",
+      "to_port": "80"
+    },
+    "protocol_name": "TCP",
+    "protocol_number": "6",
+    "cidr_blocks": {
+      "v4_cidr_blocks": [
+        "62.84.112.216/32"
+      ]
+    }
+  }
+]

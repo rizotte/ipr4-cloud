@@ -1,0 +1,40 @@
+[
+  {
+    "name": "ipr4-web-2",
+    "status": "RUNNING",
+    "hostname": null,
+    "zone_id": "ru-central1-a",
+    "network_interfaces": [
+      {
+        "index": "0",
+        "mac_address": "d0:0d:59:57:40:bc",
+        "subnet_id": "e9bvv7cs1dngstpqsc5u",
+        "primary_v4_address": {
+          "address": "10.44.0.12"
+        },
+        "security_group_ids": [
+          "enp0941og7uua3bd0r07"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "ipr4-web-1",
+    "status": "RUNNING",
+    "hostname": null,
+    "zone_id": "ru-central1-a",
+    "network_interfaces": [
+      {
+        "index": "0",
+        "mac_address": "d0:0d:11:d6:2d:9d",
+        "subnet_id": "e9bvv7cs1dngstpqsc5u",
+        "primary_v4_address": {
+          "address": "10.44.0.11"
+        },
+        "security_group_ids": [
+          "enp0941og7uua3bd0r07"
+        ]
+      }
+    ]
+  }
+]
